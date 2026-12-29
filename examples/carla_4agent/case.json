@@ -1,0 +1,14 @@
+{
+  "coordinate_system": "panoworld_native_common",
+  "translation_scale": 0.646,
+  "num_frames": 77,
+  "fps": 15.0,
+  "num_agents": 4,
+  "sample_id": "carla_4agent",
+  "prompts_file": "prompts.json",
+  "cameras_file": "cameras.json",
+  "caption_provenance": {
+    "source": "existing selected multi-agent dataset captions",
+    "original_sample_id": "multiagent4_300_15fps/sample_0044"
+  }
+}

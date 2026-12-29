@@ -1,0 +1,14 @@
+{
+  "num_agents": 2,
+  "coordinate_system": "panoworld_native_common",
+  "translation_scale": 0.646,
+  "num_frames": 77,
+  "fps": 15,
+  "sample_id": "carla_night",
+  "prompts_file": "prompts.json",
+  "cameras_file": "cameras.json",
+  "caption_provenance": {
+    "source": "provided dataset annotations; full text included",
+    "stage1_policy": "historical static panorama caption"
+  }
+}

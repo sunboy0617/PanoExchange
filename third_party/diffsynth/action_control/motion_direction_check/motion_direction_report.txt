@@ -1,0 +1,39 @@
+============================================================
+Motion direction check (convention: -x=forward, +y=left, -z=up)
+============================================================
+Pose file: /media/nfs/tmp_data/lihaoyuan/data/insv2mp4/dataset_train/光明(迳口公园)_06/slice_000/pose.txt
+Frames: 81
+
+Axis meaning:
+  t[0] (X): negative = camera toward forward (-x)
+  t[1] (Y): positive = camera toward left (+y)
+  t[2] (Z): negative = camera toward up (-z)
+
+Inter-frame delta = t[i+1] - t[i]:
+  delta[0] < 0 => forward   delta[1] > 0 => left   delta[2] < 0 => up
+
+  frame 0->1: delta=(-0.0500, 0.0100, 0.0051)  => forward+left+down
+  frame 1->2: delta=(-0.0500, 0.0121, 0.0037)  => forward+left+down
+  frame 2->3: delta=(-0.0500, 0.0113, 0.0040)  => forward+left+down
+  frame 3->4: delta=(-0.0500, 0.0098, 0.0040)  => forward+left+down
+  frame 4->5: delta=(-0.0500, 0.0081, 0.0038)  => forward+left+down
+  frame 5->6: delta=(-0.0500, 0.0068, 0.0032)  => forward+left+down
+  frame 6->7: delta=(-0.0500, 0.0064, 0.0030)  => forward+left+down
+  frame 7->8: delta=(-0.0500, 0.0061, 0.0031)  => forward+left+down
+  frame 8->9: delta=(-0.0500, 0.0057, 0.0031)  => forward+left+down
+  frame 9->10: delta=(-0.0500, 0.0052, 0.0032)  => forward+left+down
+  frame 10->11: delta=(-0.0500, 0.0046, 0.0031)  => forward+left+down
+  frame 11->12: delta=(-0.0500, 0.0045, 0.0034)  => forward+left+down
+  frame 12->13: delta=(-0.0500, 0.0048, 0.0038)  => forward+left+down
+  frame 13->14: delta=(-0.0500, 0.0051, 0.0038)  => forward+left+down
+  frame 14->15: delta=(-0.0500, 0.0054, 0.0038)  => forward+left+down
+  frame 15->16: delta=(-0.0500, 0.0056, 0.0032)  => forward+left+down
+  frame 16->17: delta=(-0.0500, 0.0059, 0.0029)  => forward+left+down
+  frame 17->18: delta=(-0.0500, 0.0061, 0.0025)  => forward+left+down
+  frame 18->19: delta=(-0.0500, 0.0062, 0.0021)  => forward+left+down
+  frame 19->20: delta=(-0.0500, 0.0062, 0.0019)  => forward+left+down
+  ... 80 segments total
+
+Plücker check: ray origins match pose translation OK
+
+============================================================

@@ -1,0 +1,15 @@
+{
+  "wan22_dir": "/path/to/wan22_dir",
+  "flux_model": "/path/to/flux_model",
+  "gimbal_lora": "/path/to/gimbal_lora",
+  "stage1_checkpoint": "/path/to/stage1_checkpoint",
+  "stage2_checkpoint": "/path/to/release_full_v1/checkpoint-010000",
+  "stage1_python": "/path/to/stage1_python",
+  "stage2_python": "/path/to/stage2_python",
+  "pano_lora": "/path/to/pano_lora",
+  "pano_action": "/path/to/pano_action",
+  "pov_control_checkpoint": "/path/to/pov_control_checkpoint",
+  "perspective_base_checkpoint": "/path/to/perspective_base_checkpoint",
+  "da3_source": "/path/to/da3_source",
+  "da3_model": "/path/to/da3_model"
+}

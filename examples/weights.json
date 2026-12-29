@@ -1,0 +1,23 @@
+{
+  "stage1_checkpoint": {
+    "series": "stage1_v1",
+    "checkpoint_directory_name": "checkpoint-005700",
+    "file": "pytorch_lora_weights.safetensors",
+    "bytes": 261602504,
+    "sha256": "78a9b74d1a7b8b248586d30dee1e007edb352bd4081932839068b76f2671e499"
+  },
+  "stage2_checkpoint": {
+    "series": "release_full_v1",
+    "checkpoint_directory_name": "checkpoint-010000",
+    "file": "adapters.safetensors",
+    "bytes": 1649340392,
+    "sha256": "61bf6185412f145897d89f4e074f58f4a1882fe5260bc3b16a24e7fa5777cc84"
+  },
+  "perspective_base_checkpoint": {
+    "series": "perspective_base",
+    "checkpoint_directory_name": "checkpoint-030000",
+    "file": "perspective_adapter.safetensors",
+    "bytes": 1170274432,
+    "sha256": "dbbb5ed50c77f8d35335cc6d54a900755cb273735b913fcfc84ba0ff9841ff21"
+  }
+}

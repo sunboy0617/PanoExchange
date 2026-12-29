@@ -1,0 +1,16 @@
+root: .
+base_model: configured_in_runtime
+gimbal_lora: configured_in_runtime
+output_dir: outputs/stage1
+resolution:
+  width: 1920
+  height: 960
+data:
+  max_sequence_length: 512
+validation:
+  seed: 123
+  steps: 50
+  guidance: 30.0
+# Compatibility field required by the shared config validator; not a training recipe.
+training:
+  batch_size: 1

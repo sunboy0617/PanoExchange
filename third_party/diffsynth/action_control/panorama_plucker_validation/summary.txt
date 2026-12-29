@@ -1,0 +1,18 @@
+Panorama Plücker validation summary
+==================================================
+  ray_unit: True
+  ray_norm_max_err: 1.1920928955078125e-07
+  plucker_perp_dm: True
+  plucker_dot_max: 0.0
+  plucker_perp_md: True
+  d_world_norm: 1.0
+  viewmats_shape: (1, 4096, 4, 4)
+  viewmats_count_ok: True
+  viewmat_orthogonal: True
+
+Pass: True
+
+Figures:
+  - rays_plucker.png: ray direction / |m| / d·m / |d|
+  - viewmats_check.png: viewmats rotation determinant and orthogonality
+  - equirectangular_coverage.png: longitude/latitude coverage

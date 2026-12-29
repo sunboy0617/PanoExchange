@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "panoexchange"
+version = "0.1.0.dev0"
+description = "Geometry-guided joint panoramic and multi-agent video generation"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+include = ["panoexchange*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

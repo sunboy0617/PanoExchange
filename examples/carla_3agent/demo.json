@@ -1,0 +1,11 @@
+{
+  "title": "CARLA 3-agent sample_0227",
+  "stage1_checkpoint_key": "stage1_checkpoint",
+  "stage2_checkpoint_key": "stage2_checkpoint",
+  "stage1_steps": 50,
+  "steps": 50,
+  "stage1_seed": 123,
+  "seed": 42,
+  "pers_guidance": 3.0,
+  "pano_guidance": 5.0
+}

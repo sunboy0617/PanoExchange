@@ -1,0 +1,59 @@
+sizes:
+  a:
+  - 480
+  - 832
+  b:
+  - 480
+  - 832
+  pano:
+  - 480
+  - 960
+num_frames: 77
+seed: 42
+train_stage: exchange_lora
+lora_rank: 64
+lora_alpha: 64.0
+exchange_layers:
+- 1
+- 3
+- 5
+- 7
+- 9
+- 11
+- 13
+- 15
+- 17
+- 19
+- 21
+- 23
+- 25
+- 27
+exchange_width: 256
+exchange_heads: 4
+exchange_enabled: true
+exchange_type: pointcloud_local_v2
+max_surfaces: 2
+local_grid_size: 3
+local_grid_radius: 0.5
+local_offsets: fixed
+offset_bound: 0.25
+query_chunk_size: 256
+visibility_abs_m: 0.5
+visibility_rel: 0.1
+wan_gradient_checkpointing: true
+exchange_gradient_checkpointing: false
+sigma_shift: 5.0
+pano_loss_weight: 0.25
+text_dropout: 0.1
+depth_device: cuda
+process_res: 504
+cube_size: 384
+cube_fov: 100.0
+sky_threshold: 0.5
+confidence_percentile: 5.0
+edge_threshold: 0.08
+read_mode: candidate_only
+pov_ffn_lora_rank: 64
+pov_ffn_lora_alpha: 64.0
+pano_ffn_lora_rank: 64
+pano_ffn_lora_alpha: 64.0
