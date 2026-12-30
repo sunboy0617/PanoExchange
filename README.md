@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/arXiv-2612.47118-b31b1b.svg" alt="arXiv coming soon"/> &nbsp;
+  <a href="https://arxiv.org/abs/2612.47118"><img src="https://img.shields.io/badge/arXiv-2612.47118-b31b1b.svg" alt="arXiv 2612.47118"/></a> &nbsp;
   <a href="https://haowensun-me.github.io/panoexchange"><img src="https://img.shields.io/badge/Project_Page-Website-green.svg" alt="Project page"/></a> &nbsp;
   <a href="https://huggingface.co/datasets/Sunboy0617/PanoXAgent"><img src="assets/hugging-face-tasks.svg" alt="Hugging Face Dataset"/></a> &nbsp;
   <a href="#-1-installation"><img src="https://img.shields.io/badge/Installation-Python_3.10-blue.svg" alt="Installation for Python 3.10"/></a> &nbsp;
