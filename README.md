@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/arXiv-2612.xxxxx-b31b1b.svg" alt="arXiv coming soon"/> &nbsp;
+  <img src="https://img.shields.io/badge/arXiv-2612.47118-b31b1b.svg" alt="arXiv coming soon"/> &nbsp;
   <a href="https://haowensun-me.github.io/panoexchange"><img src="https://img.shields.io/badge/Project_Page-Website-green.svg" alt="Project page"/></a> &nbsp;
   <a href="https://huggingface.co/datasets/Sunboy0617/PanoXAgent"><img src="assets/hugging-face-tasks.svg" alt="Hugging Face Dataset"/></a> &nbsp;
   <a href="#-1-installation"><img src="https://img.shields.io/badge/Installation-Python_3.10-blue.svg" alt="Installation for Python 3.10"/></a> &nbsp;
@@ -32,7 +32,7 @@
 </p>
 
 ## 🔥 News
-- **[2026/12]** — Release the PanoExchange [paper](https://arxiv.org/abs/2612.xxxxx) and [project page](https://haowensun-me.github.io/panoexchange/).
+- **[2026/12]** — Release the PanoExchange [paper](https://arxiv.org/abs/2612.47118) and [project page](https://haowensun-me.github.io/panoexchange/).
 - **[2026/12]** — Release inference and data processing code here, and [PanoXAgent dataset](https://huggingface.co/datasets/Sunboy0617/PanoXAgent) .
 
 
@@ -168,7 +168,7 @@ If you use PanoExchange in your research, please consider to cite our paper:
 @misc{panoexchange,
   title  = {{PanoExchange}: Consistent Multi-Agent World Modeling with a Shared Panoramic State},
   author  = {Sun, Haowen and Zhang, Yiwei and Zeng, Ruian and Zhang, Yanran and Zheng, Wenzhao and Zhou, Jie and Tan, Yap-Peng and Lu, Jiwen},
-  journal = {arXiv preprint arXiv:2612.xxxxx},
+  journal = {arXiv preprint arXiv:2612.47118},
   year    = {2026}
 }
 ```
